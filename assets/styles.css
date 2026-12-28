@@ -337,3 +337,46 @@ footer a { color: #C9D4E0; text-decoration: none; }
     width: min(var(--max), calc(100% - 32px));
   }
 }
+
+[id] { scroll-margin-top: 84px; }
+.scopes table a {
+  color: #0B7F7E;
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: rgba(11, 127, 126, 0.35);
+  text-underline-offset: 3px;
+}
+.scopes table a:hover,
+.scopes table a:focus-visible {
+  color: #086665;
+  text-decoration-color: #0B7F7E;
+}
+.scopes table .solve-links { margin-top: 8px; line-height: 1.5; }
+.scopes table td { vertical-align: top; }
+
+@media (max-width: 760px) {
+  .scopes .table-scroll { overflow: visible; }
+  .scopes table,
+  .scopes table tbody,
+  .scopes table tr,
+  .scopes table td { display: block; width: 100%; min-width: 0; }
+  .scopes table thead { display: none; }
+  .scopes table tr { border-bottom: 1px solid #EEF2F6; padding: 16px 16px 14px; }
+  .scopes table tr:last-child { border-bottom: none; }
+  .scopes table td { border-bottom: none; padding: 3px 0; }
+  .scopes table td.site { font-size: 17px; margin-bottom: 6px; }
+  .scopes table td:nth-child(2)::before,
+  .scopes table td:nth-child(3)::before,
+  .scopes table td:nth-child(4)::before {
+    display: block;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #64748B;
+    margin: 8px 0 2px;
+  }
+  .scopes table td:nth-child(2)::before { content: "Cadence & edge"; }
+  .scopes table td:nth-child(3)::before { content: "Common failure mode"; }
+  .scopes table td:nth-child(4)::before { content: "How we solve it"; color: #0B7F7E; }
+}
