@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>High-Volume Industrial Telemetry · Field-to-Enterprise Data · UK &amp; Europe</title>
+<meta name="description" content="Resilient field-to-enterprise telemetry: buffered edge ingestion, fleet and SIM governance, and proactive retained operations.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+<header class="site-nav">
+  <div class="wrap">
+    <a class="brand" href="../">
+      <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true">
+  <rect x="0.5" y="0.5" width="31" height="31" rx="8" fill="#0EA5A4"/>
+  <circle cx="16" cy="21" r="2.4" fill="#fff"/>
+  <path d="M10.5 17.2a7.6 7.6 0 0 1 11 0" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <path d="M6.6 13.2a13 13 0 0 1 18.8 0" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+  <path d="M3.2 9.4a17.8 17.8 0 0 1 25.6 0" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity="0.4"/>
+</svg>
+      Field-to-Cloud IoT
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="../">Home</a>
+      <a href="../surveys/">LoRaWAN Surveys</a>
+      <a href="../telemetry/" aria-current="page">High-Volume Telemetry</a>
+      <a class="btn" href="#book">Book a call</a>
+    </nav>
+  </div>
+</header>
+
+
+
+  
+
+  <header class="hero" id="architecture">
+    <div class="hero-grid">
+      <div>
+        <div class="kicker"><i></i>High-volume industrial telemetry · UK &amp; Europe</div>
+        <h1>High-volume industrial telemetry that <span>doesn't drop data</span> at scale.</h1>
+        <p class="sub">Resilient field-to-enterprise data pipelines, from Modbus and LoRaWAN edge devices through cellular to your platform, cloud or SCADA. Built and run for you, without building an internal IoT operations team.</p>
+        <div class="hero-ctas">
+          <a class="btn" href="#book">Book a 30-minute architecture call <span aria-hidden="true">→</span></a>
+          <a class="btn btn-ghost" href="#architecture">See the architecture</a>
+        </div>
+        <div class="pills">
+          <span class="pill"><svg viewBox="0 0 16 16" fill="none"><path d="M8 1.5l5.5 2v4c0 3.4-2.3 6-5.5 7-3.2-1-5.5-3.6-5.5-7v-4L8 1.5z" stroke="#5EEAD4" stroke-width="1.4" stroke-linejoin="round"/><path d="M5.6 8l1.7 1.7 3.2-3.4" stroke="#5EEAD4" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Utility-grade resilience</span>
+          <span class="pill"><svg viewBox="0 0 16 16" fill="none"><rect x="2" y="3" width="12" height="3" rx="0.8" stroke="#5EEAD4" stroke-width="1.4"/><rect x="2" y="7" width="12" height="3" rx="0.8" stroke="#5EEAD4" stroke-width="1.4"/><rect x="2" y="11" width="12" height="3" rx="0.8" stroke="#5EEAD4" stroke-width="1.4"/></svg>Buffered edge-to-cloud</span>
+          <span class="pill"><svg viewBox="0 0 16 16" fill="none"><rect x="3" y="7" width="10" height="7" rx="1.4" stroke="#5EEAD4" stroke-width="1.4"/><path d="M5.5 7V5a2.5 2.5 0 0 1 4.8-1" stroke="#5EEAD4" stroke-width="1.4" stroke-linecap="round"/></svg>Zero vendor lock-in</span>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <svg viewBox="0 0 400 392" xmlns="http://www.w3.org/2000/svg" font-family="Inter, DejaVu Sans, sans-serif">
+          <defs>
+            <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#0E2438"/>
+              <stop offset="1" stop-color="#0A1A2A"/>
+            </linearGradient>
+            <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+              <path d="M1 1l6 4-6 4" fill="none" stroke="#2DD4BF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </marker>
+          </defs>
+          <rect width="400" height="392" fill="url(#bg)"/>
+          <g opacity="0.06" stroke="#fff" stroke-width="1">
+            <path d="M0 40h400M0 80h400M0 120h400M0 160h400M0 200h400M0 240h400M0 280h400M0 320h400M0 360h400"/>
+            <path d="M40 0v392M80 0v392M120 0v392M160 0v392M200 0v392M240 0v392M280 0v392M320 0v392M360 0v392"/>
+          </g>
+
+          <text x="18" y="26" fill="#5EEAD4" font-size="9.5" font-weight="700" letter-spacing="1.4">EDGE-TO-ENTERPRISE ARCHITECTURE</text>
+          <circle cx="318" cy="22" r="3.2" fill="#34D399"/>
+          <text x="326" y="26" fill="#94A3B8" font-size="9">Live pipeline</text>
+
+          
+          <g>
+            <rect x="18" y="40" width="364" height="66" rx="9" fill="#102A40" stroke="#1F3B55" stroke-width="1.2"/>
+            <rect x="30" y="53" width="40" height="40" rx="9" fill="#0EA5A4" opacity="0.16"/>
+            <g stroke="#5EEAD4" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="39" y="64" width="22" height="18" rx="2"/>
+              <path d="M44 64v-5M56 64v-5M44 82v5M56 82v5M39 70h-4M39 76h-4M61 70h4M61 76h4"/>
+            </g>
+            <text x="82" y="62" fill="#2DD4BF" font-size="8.5" font-weight="700" letter-spacing="1.2">01 · FIELD ASSETS</text>
+            <text x="82" y="78" fill="#fff" font-size="12.5" font-weight="700">PLCs, meters &amp; sensors</text>
+            <text x="82" y="94" fill="#9FB0C3" font-size="9.5">PLCs · Modbus RTU/TCP · LoRaWAN sensors</text>
+          </g>
+
+          <path d="M200 106v14" stroke="#2DD4BF" stroke-width="1.8" marker-end="url(#arr)"/>
+          <text x="210" y="117" fill="#7DD3C8" font-size="8.5">Poll · Sub-min to 15-min</text>
+
+          
+          <g>
+            <rect x="18" y="124" width="364" height="66" rx="9" fill="#102A40" stroke="#1F3B55" stroke-width="1.2"/>
+            <rect x="30" y="137" width="40" height="40" rx="9" fill="#0EA5A4" opacity="0.16"/>
+            <g stroke="#5EEAD4" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="38" y="150" width="24" height="16" rx="2.5"/>
+              <path d="M44 150v-6M56 150v-6"/>
+              <circle cx="44" cy="158" r="1.4" fill="#5EEAD4" stroke="none"/>
+              <circle cx="50" cy="158" r="1.4" fill="#5EEAD4" stroke="none"/>
+            </g>
+            <text x="82" y="146" fill="#2DD4BF" font-size="8.5" font-weight="700" letter-spacing="1.2">02 · BUFFERED EDGE</text>
+            <text x="82" y="162" fill="#fff" font-size="12.5" font-weight="700">Industrial cellular router</text>
+            <text x="82" y="178" fill="#9FB0C3" font-size="9.5">Store-and-forward · MQTT over TLS</text>
+            <g>
+              <rect x="236" y="146" width="136" height="20" rx="10" fill="#0B3B3A" stroke="#1E6B68"/>
+              <circle cx="248" cy="156" r="2.6" fill="#34D399"/>
+              <text x="255" y="159.5" fill="#A7F3D0" font-size="8.6" font-weight="600">0% gap · Store &amp; forward</text>
+            </g>
+          </g>
+
+          <path d="M200 190v14" stroke="#2DD4BF" stroke-width="1.8" marker-end="url(#arr)"/>
+          <text x="210" y="201" fill="#7DD3C8" font-size="8.5">MQTT / TLS · cellular</text>
+
+          
+          <g>
+            <rect x="18" y="208" width="364" height="66" rx="9" fill="#102A40" stroke="#1F3B55" stroke-width="1.2"/>
+            <rect x="30" y="221" width="40" height="40" rx="9" fill="#0EA5A4" opacity="0.16"/>
+            <g stroke="#5EEAD4" stroke-width="1.8" fill="none" stroke-linecap="round">
+              <ellipse cx="50" cy="234" rx="11" ry="4"/>
+              <path d="M39 234v14c0 2.2 4.9 4 11 4s11-1.8 11-4v-14"/>
+              <path d="M39 241c0 2.2 4.9 4 11 4s11-1.8 11-4"/>
+            </g>
+            <text x="82" y="230" fill="#2DD4BF" font-size="8.5" font-weight="700" letter-spacing="1.2">03 · TELEMETRY PLATFORM</text>
+            <text x="82" y="246" fill="#fff" font-size="12.5" font-weight="700">Multi-tenant ingestion</text>
+            <text x="82" y="262" fill="#9FB0C3" font-size="9.5">Validation · time-series storage</text>
+            <g>
+              <rect x="236" y="230" width="136" height="20" rx="10" fill="#0B3B3A" stroke="#1E6B68"/>
+              <circle cx="248" cy="240" r="2.6" fill="#34D399"/>
+              <text x="255" y="243.5" fill="#A7F3D0" font-size="8.6" font-weight="600">Fleet &amp; SIM monitored</text>
+            </g>
+          </g>
+
+          <path d="M200 274v14" stroke="#2DD4BF" stroke-width="1.8" marker-end="url(#arr)"/>
+          <text x="210" y="285" fill="#7DD3C8" font-size="8.5">Validated streams</text>
+
+          
+          <g>
+            <rect x="18" y="292" width="364" height="66" rx="9" fill="#102A40" stroke="#1F3B55" stroke-width="1.2"/>
+            <rect x="30" y="305" width="40" height="40" rx="9" fill="#0EA5A4" opacity="0.16"/>
+            <g stroke="#5EEAD4" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="38" y="313" width="24" height="17" rx="2"/>
+              <path d="M38 334h24M46 320l-3 3 3 3M54 320l3 3-3 3"/>
+            </g>
+            <text x="82" y="314" fill="#2DD4BF" font-size="8.5" font-weight="700" letter-spacing="1.2">04 · ENTERPRISE FEEDS</text>
+            <text x="82" y="330" fill="#fff" font-size="12.5" font-weight="700">Your systems, your data</text>
+            <text x="82" y="346" fill="#9FB0C3" font-size="9.5">REST APIs · Webhooks · Azure/AWS · Power BI · SCADA</text>
+          </g>
+
+          <text x="18" y="378" fill="#7C8DA3" font-size="8.5">Buffered at the edge · validated in the platform · delivered where your teams work</text>
+        </svg>
+      </div>
+    </div>
+  </header>
+
+  <section class="who wrap">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow">Who this is for</div>
+        <h2 class="sec-title">Built for teams scaling telemetry across many sites</h2>
+      </div>
+      <p class="sec-lead">Whether you run a regulated estate, a multi-site operation, or deliver telemetry for clients.</p>
+    </div>
+
+    <div class="cards4">
+      <div class="who-card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#0B7F7E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.4 6 10.5A6 6 0 0 1 6 13.5C6 9.4 12 3 12 3z"/><path d="M9.5 14a2.5 2.5 0 0 0 2.5 2.5"/></svg></div>
+        <div>
+          <h3>Water, Energy &amp; Utilities</h3>
+          <p>Regulated operators managing AMP8 compliance, CSO, flow, level and quality monitoring, pumping stations and remote outstations.</p>
+          <div class="need"><b>You need:</b> complete, auditable records from every outstation.</div>
+        </div>
+      </div>
+      <div class="who-card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#0B7F7E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V10l6 3.5V10l6 3.5V6l6 3v12H3z"/><path d="M7 17h2M12 17h2M17 17h2"/></svg></div>
+        <div>
+          <h3>Industrial &amp; Cold Chain</h3>
+          <p>Multi-site operators connecting PLCs, Modbus meters, refrigeration, compressed air and energy sub-metering.</p>
+          <div class="need"><b>You need:</b> high-frequency data that survives cellular blips.</div>
+        </div>
+      </div>
+      <div class="who-card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#0B7F7E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/><path d="M2 20h20"/></svg></div>
+        <div>
+          <h3>Critical Infrastructure &amp; Estates</h3>
+          <p>Flood, rail, highways and commercial portfolio teams monitoring distributed assets across wide geographies.</p>
+          <div class="need"><b>You need:</b> one view of fleet health, not site-by-site guesswork.</div>
+        </div>
+      </div>
+      <div class="who-card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#0B7F7E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M3.5 19c.6-3 2.8-4.5 5.5-4.5s4.9 1.5 5.5 4.5"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 14.6c2.6.2 4.4 1.6 5 4.4"/></svg></div>
+        <div>
+          <h3>System Integrators &amp; Consultancies</h3>
+          <p>IoT consultancies and integrators who want a proven, partner-run data pipeline instead of building and running one in-house.</p>
+          <div class="need"><b>You need:</b> reliable delivery and operations behind your client offer.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="callstrip">
+      <div>
+        <div class="cs-k">The 30-minute architecture &amp; PoC call</div>
+        <h3>Arrive with a rough idea,<br>leave with an architecture</h3>
+        <p>A short conversation with an engineer. No obligation, and no preparation needed beyond a rough picture of your estate.</p>
+      </div>
+      <ul class="cs-list">
+        <li><b>01</b><span>A recommended edge-to-cloud architecture for your assets</span></li>
+        <li><b>02</b><span>Whether a bench or single-site PoC fits, and its scope</span></li>
+        <li><b>03</b><span>How buffering, fleet health and enterprise feeds would work</span></li>
+        <li><b>04</b><span>An indicative fixed fee and timeline for the next step</span></li>
+      </ul>
+    </div>
+  </section>
+
+
+
+
+  <section class="pillars wrap">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow">Capabilities</div>
+        <h2 class="sec-title">What is under the hood</h2>
+      </div>
+      <p class="sec-lead">Four pillars that keep high-frequency data complete, from the field device to the systems your teams rely on.</p>
+    </div>
+
+    <div class="grid2">
+      <div class="dcard">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#0B7F7E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="10" rx="2"/><path d="M7 8V4M17 8V4"/><circle cx="8" cy="13" r="1" fill="#0B7F7E"/><circle cx="12" cy="13" r="1" fill="#0B7F7E"/></svg></div>
+        <div>
+          <div class="dnum">01</div>
+          <h3>Buffered edge ingestion</h3>
+          <p>Industrial routers and gateways (Teltonika and RMS, Modbus-to-MQTT, cellular and LoRaWAN) with local store-and-forward, so cellular blips never lose high-frequency readings.</p>
+          <div class="tags"><span>Store-and-forward</span><span>Modbus-to-MQTT</span><span>Cellular &amp; LoRaWAN</span></div>
+        </div>
+      </div>
+      <div class="dcard">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#0B7F7E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6"/><path d="M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/></svg></div>
+        <div>
+          <div class="dnum">02</div>
+          <h3>Enterprise-ready delivery</h3>
+          <p>Validated, structured time-series streams into a dedicated multi-tenant platform (ThingsBoard), plus clean APIs, webhooks and feeds into Azure, AWS, Power BI or your existing SCADA.</p>
+          <div class="tags"><span>Validated streams</span><span>REST &amp; webhooks</span><span>SCADA-ready</span></div>
+        </div>
+      </div>
+      <div class="dcard">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#0B7F7E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/><path d="M7 12l3-3 2.5 2.5L17 7"/></svg></div>
+        <div>
+          <div class="dnum">03</div>
+          <h3>Fleet, SIM &amp; billing governance</h3>
+          <p>Centralised device health, remote configuration and SIM and data reconciliation, so estates don't silently go dark or rack up runaway cellular bills.</p>
+          <div class="tags"><span>Device health</span><span>Remote config</span><span>SIM reconciliation</span></div>
+        </div>
+      </div>
+      <div class="dcard">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#0B7F7E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0-6 6c0 4-2 5.5-2 5.5h16S18 13 18 9a6 6 0 0 0-6-6z"/><path d="M10 18a2 2 0 0 0 4 0"/><path d="M12 7v2.5l1.6 1"/></svg></div>
+        <div>
+          <div class="dnum">04</div>
+          <h3>Proactive retained operations</h3>
+          <p>Ongoing monitoring and engineering support, including automated health and anomaly checks, catching gateway, SIM or ingestion issues before ops teams notice missing data.</p>
+          <div class="tags"><span>Automated checks</span><span>Anomaly alerts</span><span>Engineering support</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pkgs wrap">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow">Engagement models</div>
+        <h2 class="sec-title">Three ways to engage,<br>starting small</h2>
+      </div>
+      <p class="sec-lead">Every engagement is fixed-scope, agreed on the architecture call, and delivered with a clear engineering handover.</p>
+    </div>
+
+    <div class="cards3">
+      <div class="pkg featured">
+        <div class="badge teal">Recommended starting point</div>
+        <h3>Fixed-scope PoC</h3>
+        <p class="tag">Prove ingestion, buffering and the enterprise feed before committing to an estate rollout.</p>
+        <ul>
+          <li>Bench or single-site live data pipeline</li>
+          <li>Modbus or LoRaWAN ingestion configured</li>
+          <li>Store-and-forward tested through an outage</li>
+          <li>Sample feed into your target system</li>
+        </ul>
+        <div class="meta">
+          <div><span>Format</span><b>Bench or single site</b></div>
+          <div><span>Timeline</span><b>2–3 weeks</b></div>
+        </div>
+      </div>
+      <div class="pkg">
+        <div class="badge">Scale</div>
+        <h3>Production rollout &amp; migration</h3>
+        <p class="tag">Take a proven pipeline across the estate, or move cleanly off a fragile legacy platform.</p>
+        <ul>
+          <li>Full multi-site deployment</li>
+          <li>Modbus register mapping</li>
+          <li>Fleet onboarding and configuration</li>
+          <li>Clean handover or legacy migration</li>
+        </ul>
+        <div class="meta">
+          <div><span>Format</span><b>Multi-site estate</b></div>
+          <div><span>Timeline</span><b>Scoped on the call</b></div>
+        </div>
+      </div>
+      <div class="pkg">
+        <div class="badge">Ongoing</div>
+        <h3>Retained fleet &amp; platform ops</h3>
+        <p class="tag">Keep the fleet healthy and the data complete, without hiring an internal IoT operations team.</p>
+        <ul>
+          <li>SLA-backed monitoring</li>
+          <li>SIM and cost reconciliation</li>
+          <li>Firmware and config governance</li>
+          <li>Proactive incident response</li>
+        </ul>
+        <div class="meta">
+          <div><span>Format</span><b>Monthly retainer</b></div>
+          <div><span>Cover</span><b>Fleet &amp; platform</b></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+
+  <section class="why wrap">
+    <div class="eyebrow">Why work with us</div>
+    <h2 class="sec-title">Built by people who have run telemetry at scale</h2>
+    <div class="why-grid">
+      <div class="why-item">
+        <div class="big">Utility-grade</div>
+        <h3>Built by regulated-utility operators</h3>
+        <p>Hands-on experience running regulated utility-grade and industrial telemetry operations, where missing data has real consequences.</p>
+      </div>
+      <div class="why-item">
+        <div class="big">Independent</div>
+        <h3>Independent &amp; vendor-agnostic</h3>
+        <p>We design around open industrial standards and your existing systems, so you own the data, the configuration and the choice of platform.</p>
+      </div>
+      <div class="why-item">
+        <div class="big">Fixed scope</div>
+        <h3>Predictable fixed-scope delivery</h3>
+        <p>Scope, deliverables and fees agreed upfront, starting with a small PoC so you see results before committing to a rollout.</p>
+      </div>
+    </div>
+    <div class="platforms">
+      <div class="lbl">Built on proven open industrial standards</div>
+      <div class="names">
+        <span>Modbus RTU/TCP</span><span>MQTT / TLS</span><span>Teltonika RMS</span><span>LoRaWAN</span><span>ThingsBoard</span><span>REST / Webhooks</span><span>Azure &amp; AWS</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="how wrap">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow">How it works</div>
+        <h2 class="sec-title">From first call to a running<br>fleet in four steps</h2>
+      </div>
+      <p class="sec-lead">A low-commitment start: 30 minutes to agree the architecture and whether a PoC is right for you.</p>
+    </div>
+    <div class="steps">
+      <div class="step first">
+        <div class="n">1</div>
+        <h3>30-minute architecture call</h3>
+        <p>We discuss your assets, protocols, polling intervals and where the data needs to land.</p>
+        <span class="when">Free · 30 minutes</span>
+      </div>
+      <div class="step">
+        <div class="n">2</div>
+        <h3>Fixed-scope PoC</h3>
+        <p>A bench or single-site pipeline proving ingestion, buffering and the enterprise feed.</p>
+        <span class="when">2–3 weeks</span>
+      </div>
+      <div class="step">
+        <div class="n">3</div>
+        <h3>Multi-site production rollout</h3>
+        <p>Register mapping, fleet onboarding and deployment across the estate, or migration from legacy.</p>
+        <span class="when">Scoped per estate</span>
+      </div>
+      <div class="step">
+        <div class="n">4</div>
+        <h3>Handover or retained operations</h3>
+        <p>A clean handover to your team, or ongoing monitoring, SIM governance and incident response.</p>
+        <span class="when">Your choice</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="scopes wrap">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow">Typical telemetry profiles</div>
+        <h2 class="sec-title">How deployments usually look</h2>
+      </div>
+      <p class="sec-lead">Indicative only. Your architecture call confirms the exact cadence, connectivity and scope.</p>
+    </div>
+    <div class="table-scroll"><table>
+      <thead>
+        <tr><th>Deployment</th><th>Typical data cadence</th><th>Edge connectivity</th><th>Key operational risk solved</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="site">Regulated water &amp; wastewater</td>
+          <td class="dur">1 to 15 min</td>
+          <td>Cellular routers, Modbus from PLCs</td>
+          <td>Gaps in compliance and CSO records during outages</td>
+        </tr>
+        <tr>
+          <td class="site">Industrial &amp; cold chain</td>
+          <td class="dur">Sub-minute to 5 min</td>
+          <td>Modbus RTU/TCP, LoRaWAN sensors</td>
+          <td>Lost high-frequency readings and unseen equipment faults</td>
+        </tr>
+        <tr>
+          <td class="site">Energy &amp; renewables</td>
+          <td class="dur">1 to 15 min</td>
+          <td>Modbus meters, cellular gateways</td>
+          <td>Incomplete metering and runaway SIM data costs</td>
+        </tr>
+        <tr>
+          <td class="site">Environmental &amp; infrastructure</td>
+          <td class="dur">5 to 15 min, event-driven</td>
+          <td>LoRaWAN, cellular outstations</td>
+          <td>Remote sites going dark without anyone noticing</td>
+        </tr>
+      </tbody>
+    </table></div>
+    <div class="bring">
+      <div>
+        <h3>What to bring to the 30-minute call</h3>
+        <p class="s">Nothing formal. A rough picture is enough.</p>
+      </div>
+      <ul>
+        <li>Approximate site or asset count</li>
+        <li>Target polling interval</li>
+        <li>Protocols in use, such as Modbus or LoRaWAN</li>
+        <li>Where the data needs to land</li>
+      </ul>
+    </div>
+  </section>
+
+
+
+
+  <section class="faq4 wrap">
+    <div class="eyebrow">Common questions</div>
+    <h2 class="sec-title">Answers before you book</h2>
+    <div class="faq-grid">
+      <div class="q">
+        <h3><i>Q</i>Do we own the data and platform configuration?</h3>
+        <p>Yes. The architecture is built on open standards with zero proprietary lock-in, and you keep full ownership of your data and configuration.</p>
+      </div>
+      <div class="q">
+        <h3><i>Q</i>What happens if cellular connectivity drops on a remote site?</h3>
+        <p>Edge gateways buffer readings locally and backfill automatically on reconnect, so your time-series records stay complete.</p>
+      </div>
+      <div class="q">
+        <h3><i>Q</i>Can you integrate with our existing SCADA, Azure/AWS or Power BI stack?</h3>
+        <p>Yes. Clean REST APIs, MQTT bridges, webhooks and scheduled exports are built to fit the way your enterprise IT and OT teams already work.</p>
+      </div>
+      <div class="q">
+        <h3><i>Q</i>Can we start with a small pilot before committing to a full estate?</h3>
+        <p>Yes. Most teams begin with a fixed-price, 2–3 week bench or single-site proof of concept before deciding on a rollout.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta cta4" id="book">
+    <div class="cta-grid">
+      <div>
+        <div class="eyebrow">Next step</div>
+        <h2>Book your 30-minute<br>architecture &amp; PoC call</h2>
+        <p class="lead">A short, no-obligation conversation with an engineer about your estate, your data and the right first step.</p>
+        <div class="leave">What you leave the call with</div>
+        <ul>
+          <li>A recommended edge-to-cloud architecture</li>
+          <li>A PoC scope and timeline</li>
+          <li>An indicative fixed fee</li>
+        </ul>
+      </div>
+      <form class="form" data-book data-subject="High-volume telemetry architecture and PoC call" data-goal-label="Estate size &amp; data goal">
+        <h3>Request a call</h3>
+        <div class="fs">Tell us a little about your estate and we'll suggest a time.</div>
+        <div class="field"><label for="name">Name</label><input id="name" name="name" autocomplete="name" required></div>
+        <div class="field"><label for="email">Work email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+        <div class="field"><label for="goal">Estate size &amp; data goal</label><textarea id="goal" name="goal" rows="3"></textarea></div>
+        <button class="btn" type="submit">Book a 30-minute architecture &amp; PoC call</button>
+        <div class="fine">No obligation · Fixed-scope proposal after the call</div>
+        <div class="confirm" hidden role="status"></div>
+      </form>
+    </div>
+    <div class="recap wrap" style="padding-left:0;padding-right:0;">
+      <div><span>01 · Start small</span><b>Fixed-scope PoC</b><em>Bench or single site in 2–3 weeks</em></div>
+      <div><span>02 · Scale</span><b>Production rollout</b><em>Multi-site deployment or migration</em></div>
+      <div><span>03 · Keep it running</span><b>Retained fleet ops</b><em>Monitoring, SIMs and support</em></div>
+    </div>
+    <footer>
+      <a class="brand" href="../">
+        <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true">
+  <rect x="0.5" y="0.5" width="31" height="31" rx="8" fill="#0EA5A4"/>
+  <circle cx="16" cy="21" r="2.4" fill="#fff"/>
+  <path d="M10.5 17.2a7.6 7.6 0 0 1 11 0" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <path d="M6.6 13.2a13 13 0 0 1 18.8 0" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+  <path d="M3.2 9.4a17.8 17.8 0 0 1 25.6 0" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity="0.4"/>
+</svg>
+        Field-to-Cloud IoT
+      </a>
+      <div class="fl">
+        <a href="../surveys/">LoRaWAN Surveys</a>
+        <a href="../telemetry/">High-Volume Telemetry</a>
+        <span>Independent Industrial Telemetry Engineering · UK &amp; Europe</span>
+      </div>
+    </footer>
+  </section>
+
+
+
+<script src="../assets/site.js"></script>
+</body>
+</html>

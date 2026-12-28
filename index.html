@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Field-to-Cloud IoT · LoRaWAN Surveys &amp; High-Volume Telemetry</title>
+<meta name="description" content="Field-proven industrial IoT, from on-site RF surveys to high-volume telemetry at scale.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<header class="site-nav">
+  <div class="wrap">
+    <a class="brand" href="/">
+      <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true">
+  <rect x="0.5" y="0.5" width="31" height="31" rx="8" fill="#0EA5A4"/>
+  <circle cx="16" cy="21" r="2.4" fill="#fff"/>
+  <path d="M10.5 17.2a7.6 7.6 0 0 1 11 0" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <path d="M6.6 13.2a13 13 0 0 1 18.8 0" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+  <path d="M3.2 9.4a17.8 17.8 0 0 1 25.6 0" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity="0.4"/>
+</svg>
+      Field-to-Cloud IoT
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="/" aria-current="page">Home</a>
+      <a href="surveys/">LoRaWAN Surveys</a>
+      <a href="telemetry/">High-Volume Telemetry</a>
+      <a class="btn" href="#book">Book a call</a>
+    </nav>
+  </div>
+</header>
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="kicker"><i></i>Industrial IoT · UK &amp; Europe</div>
+      <h1>Field-proven industrial IoT — from on-site RF surveys to <span>high-volume telemetry</span> at scale.</h1>
+      <p class="sub">Independent engineering for teams who need sensors to stay online and field data to arrive complete. Start with a measured LoRaWAN survey, a fixed-scope telemetry pilot, or both — with no hardware lock-in.</p>
+      <div class="hero-ctas">
+        <a class="btn" href="/surveys/">Explore LoRaWAN Surveys</a>
+        <a class="btn btn-ghost" href="/telemetry/">Explore High-Volume Telemetry</a>
+      </div>
+      <div class="pills">
+        <span class="pill">Independent &amp; vendor-agnostic</span>
+        <span class="pill">Regulated utility-grade experience</span>
+        <span class="pill">Fixed-scope engagements</span>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <svg viewBox="0 0 400 392" xmlns="http://www.w3.org/2000/svg" font-family="Inter, DejaVu Sans, sans-serif">
+          <defs>
+            <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#0E2438"/>
+              <stop offset="1" stop-color="#0A1A2A"/>
+            </linearGradient>
+            <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+              <path d="M1 1l6 4-6 4" fill="none" stroke="#2DD4BF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </marker>
+          </defs>
+          <rect width="400" height="392" fill="url(#bg)"/>
+          <g opacity="0.06" stroke="#fff" stroke-width="1">
+            <path d="M0 40h400M0 80h400M0 120h400M0 160h400M0 200h400M0 240h400M0 280h400M0 320h400M0 360h400"/>
+            <path d="M40 0v392M80 0v392M120 0v392M160 0v392M200 0v392M240 0v392M280 0v392M320 0v392M360 0v392"/>
+          </g>
+
+          <text x="18" y="26" fill="#5EEAD4" font-size="9.5" font-weight="700" letter-spacing="1.4">EDGE-TO-ENTERPRISE ARCHITECTURE</text>
+          <circle cx="318" cy="22" r="3.2" fill="#34D399"/>
+          <text x="326" y="26" fill="#94A3B8" font-size="9">Live pipeline</text>
+
+          <!-- Stage 1 -->
+          <g>
+            <rect x="18" y="40" width="364" height="66" rx="9" fill="#102A40" stroke="#1F3B55" stroke-width="1.2"/>
+            <rect x="30" y="53" width="40" height="40" rx="9" fill="#0EA5A4" opacity="0.16"/>
+            <g stroke="#5EEAD4" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="39" y="64" width="22" height="18" rx="2"/>
+              <path d="M44 64v-5M56 64v-5M44 82v5M56 82v5M39 70h-4M39 76h-4M61 70h4M61 76h4"/>
+            </g>
+            <text x="82" y="62" fill="#2DD4BF" font-size="8.5" font-weight="700" letter-spacing="1.2">01 · FIELD ASSETS</text>
+            <text x="82" y="78" fill="#fff" font-size="12.5" font-weight="700">PLCs, meters &amp; sensors</text>
+            <text x="82" y="94" fill="#9FB0C3" font-size="9.5">PLCs · Modbus RTU/TCP · LoRaWAN sensors</text>
+          </g>
+
+          <path d="M200 106v14" stroke="#2DD4BF" stroke-width="1.8" marker-end="url(#arr)"/>
+          <text x="210" y="117" fill="#7DD3C8" font-size="8.5">Poll · Sub-min to 15-min</text>
+
+          <!-- Stage 2 -->
+          <g>
+            <rect x="18" y="124" width="364" height="66" rx="9" fill="#102A40" stroke="#1F3B55" stroke-width="1.2"/>
+            <rect x="30" y="137" width="40" height="40" rx="9" fill="#0EA5A4" opacity="0.16"/>
+            <g stroke="#5EEAD4" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="38" y="150" width="24" height="16" rx="2.5"/>
+              <path d="M44 150v-6M56 150v-6"/>
+              <circle cx="44" cy="158" r="1.4" fill="#5EEAD4" stroke="none"/>
+              <circle cx="50" cy="158" r="1.4" fill="#5EEAD4" stroke="none"/>
+            </g>
+            <text x="82" y="146" fill="#2DD4BF" font-size="8.5" font-weight="700" letter-spacing="1.2">02 · BUFFERED EDGE</text>
+            <text x="82" y="162" fill="#fff" font-size="12.5" font-weight="700">Industrial cellular router</text>
+            <text x="82" y="178" fill="#9FB0C3" font-size="9.5">Store-and-forward · MQTT over TLS</text>
+            <g>
+              <rect x="236" y="146" width="136" height="20" rx="10" fill="#0B3B3A" stroke="#1E6B68"/>
+              <circle cx="248" cy="156" r="2.6" fill="#34D399"/>
+              <text x="255" y="159.5" fill="#A7F3D0" font-size="8.6" font-weight="600">0% gap · Store &amp; forward</text>
+            </g>
+          </g>
+
+          <path d="M200 190v14" stroke="#2DD4BF" stroke-width="1.8" marker-end="url(#arr)"/>
+          <text x="210" y="201" fill="#7DD3C8" font-size="8.5">MQTT / TLS · cellular</text>
+
+          <!-- Stage 3 -->
+          <g>
+            <rect x="18" y="208" width="364" height="66" rx="9" fill="#102A40" stroke="#1F3B55" stroke-width="1.2"/>
+            <rect x="30" y="221" width="40" height="40" rx="9" fill="#0EA5A4" opacity="0.16"/>
+            <g stroke="#5EEAD4" stroke-width="1.8" fill="none" stroke-linecap="round">
+              <ellipse cx="50" cy="234" rx="11" ry="4"/>
+              <path d="M39 234v14c0 2.2 4.9 4 11 4s11-1.8 11-4v-14"/>
+              <path d="M39 241c0 2.2 4.9 4 11 4s11-1.8 11-4"/>
+            </g>
+            <text x="82" y="230" fill="#2DD4BF" font-size="8.5" font-weight="700" letter-spacing="1.2">03 · TELEMETRY PLATFORM</text>
+            <text x="82" y="246" fill="#fff" font-size="12.5" font-weight="700">Multi-tenant ingestion</text>
+            <text x="82" y="262" fill="#9FB0C3" font-size="9.5">Validation · time-series storage</text>
+            <g>
+              <rect x="236" y="230" width="136" height="20" rx="10" fill="#0B3B3A" stroke="#1E6B68"/>
+              <circle cx="248" cy="240" r="2.6" fill="#34D399"/>
+              <text x="255" y="243.5" fill="#A7F3D0" font-size="8.6" font-weight="600">Fleet &amp; SIM monitored</text>
+            </g>
+          </g>
+
+          <path d="M200 274v14" stroke="#2DD4BF" stroke-width="1.8" marker-end="url(#arr)"/>
+          <text x="210" y="285" fill="#7DD3C8" font-size="8.5">Validated streams</text>
+
+          <!-- Stage 4 -->
+          <g>
+            <rect x="18" y="292" width="364" height="66" rx="9" fill="#102A40" stroke="#1F3B55" stroke-width="1.2"/>
+            <rect x="30" y="305" width="40" height="40" rx="9" fill="#0EA5A4" opacity="0.16"/>
+            <g stroke="#5EEAD4" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="38" y="313" width="24" height="17" rx="2"/>
+              <path d="M38 334h24M46 320l-3 3 3 3M54 320l3 3-3 3"/>
+            </g>
+            <text x="82" y="314" fill="#2DD4BF" font-size="8.5" font-weight="700" letter-spacing="1.2">04 · ENTERPRISE FEEDS</text>
+            <text x="82" y="330" fill="#fff" font-size="12.5" font-weight="700">Your systems, your data</text>
+            <text x="82" y="346" fill="#9FB0C3" font-size="9.5">REST APIs · Webhooks · Azure/AWS · Power BI · SCADA</text>
+          </g>
+
+          <text x="18" y="378" fill="#7C8DA3" font-size="8.5">Buffered at the edge · validated in the platform · delivered where your teams work</text>
+        </svg>
+    </div>
+  </div>
+</header>
+
+<section class="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow">Two core services</div>
+        <h2 class="sec-title">Survey the radio, then run the data</h2>
+      </div>
+      <p class="sec-lead">Engage for one service or follow the path from coverage on site through to retained operations.</p>
+    </div>
+    <div class="service-grid">
+      <article class="service-card">
+        <div class="visual"><svg viewBox="0 0 440 392" xmlns="http://www.w3.org/2000/svg" font-family="Inter, DejaVu Sans, sans-serif">
+          <defs>
+            <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+              <path d="M20 0H0V20" fill="none" stroke="#1E3448" stroke-width="0.6"/>
+            </pattern>
+            <radialGradient id="cov" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#0EA5A4" stop-opacity="0.45"/>
+              <stop offset="55%" stop-color="#0EA5A4" stop-opacity="0.16"/>
+              <stop offset="100%" stop-color="#0EA5A4" stop-opacity="0"/>
+            </radialGradient>
+            <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3"/></filter>
+          </defs>
+          <rect width="440" height="392" fill="#0F2236"/>
+          <rect width="440" height="392" fill="url(#grid)"/>
+
+          <rect x="0" y="0" width="440" height="30" fill="#0B1B2B"/>
+          <circle cx="16" cy="15" r="3.5" fill="#2DD4BF"/>
+          <text x="26" y="19" fill="#E2E8F0" font-size="10.5" font-weight="650">Site survey · measured RF walk test</text>
+          <text x="424" y="19" fill="#7C8DA3" font-size="9" text-anchor="end">EU868 · 14 test points</text>
+
+          <circle cx="128" cy="200" r="200" fill="url(#cov)"/>
+
+          <rect x="18" y="46" width="404" height="284" rx="4" fill="#122A40" fill-opacity="0.55" stroke="#3B5570" stroke-width="1.2" stroke-dasharray="5 4"/>
+
+          <g stroke="#5B7590" stroke-width="1.2" fill="#18324A">
+            <rect x="34" y="62" width="112" height="84" rx="2"/>
+            <rect x="166" y="62" width="104" height="58" rx="2"/>
+            <rect x="292" y="62" width="112" height="112" rx="2"/>
+            <rect x="34" y="206" width="84" height="106" rx="2"/>
+            <rect x="140" y="226" width="124" height="86" rx="2"/>
+            <rect x="292" y="226" width="112" height="86" rx="2"/>
+          </g>
+          <g stroke="#2C4A66" stroke-width="1">
+            <path d="M34 104h112M90 62v84"/>
+            <path d="M166 92h104"/>
+            <path d="M292 118h112M348 62v112"/>
+            <path d="M34 258h84"/>
+            <path d="M182 226v86M222 226v86"/>
+            <path d="M292 268h112"/>
+          </g>
+          <g fill="#8FA6BC" font-size="8" font-weight="600" letter-spacing="0.6">
+            <text x="41" y="74">WAREHOUSE A</text>
+            <text x="173" y="74">OFFICE</text>
+            <text x="299" y="74">PLANT ROOM</text>
+            <text x="41" y="218">STORE B</text>
+            <text x="147" y="238">WAREHOUSE C</text>
+            <text x="299" y="238">YARD UNIT</text>
+          </g>
+
+          <g fill="none" stroke="#2DD4BF">
+            <circle cx="128" cy="200" r="50" stroke-width="1.3" stroke-opacity="0.9"/>
+            <circle cx="128" cy="200" r="100" stroke-width="1.2" stroke-opacity="0.6" stroke-dasharray="4 3"/>
+            <circle cx="128" cy="200" r="152" stroke-width="1.2" stroke-opacity="0.38" stroke-dasharray="2 4"/>
+            <circle cx="128" cy="200" r="204" stroke-width="1.1" stroke-opacity="0.22" stroke-dasharray="2 5"/>
+          </g>
+          <g font-size="7.2" fill="#5EEAD4" text-anchor="middle">
+            <rect x="111" y="244" width="34" height="10" rx="2" fill="#0F2236" opacity="0.85"/>
+            <text x="128" y="251.6">−90 dBm</text>
+            <rect x="111" y="93" width="34" height="10" rx="2" fill="#0F2236" opacity="0.85"/>
+            <text x="128" y="100.6" opacity="0.85">−105 dBm</text>
+          </g>
+
+          <circle cx="128" cy="200" r="13" fill="#0EA5A4" opacity="0.35" filter="url(#glow)"/>
+          <circle cx="128" cy="200" r="9" fill="#0B1B2B" stroke="#2DD4BF" stroke-width="1.6"/>
+          <path d="M128 206v-8M124.5 200.5L128 196l3.5 4.5" stroke="#fff" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="80" y="160" width="96" height="15" rx="3" fill="#0B1B2B" stroke="#2DD4BF" stroke-width="0.8"/>
+          <text x="128" y="170.5" fill="#E6FFFA" font-size="8" font-weight="650" text-anchor="middle">Gateway · 8 m mast</text>
+
+          <g stroke="#0F2236" stroke-width="1.5">
+            <circle cx="72" cy="124" r="4.3" fill="#22C55E"/>
+            <circle cx="214" cy="100" r="4.3" fill="#22C55E"/>
+            <circle cx="76" cy="240" r="4.3" fill="#22C55E"/>
+            <circle cx="196" cy="172" r="4.3" fill="#22C55E"/>
+            <circle cx="170" cy="262" r="4.3" fill="#22C55E"/>
+            <circle cx="110" cy="286" r="4.3" fill="#22C55E"/>
+
+            <circle cx="246" cy="262" r="4.3" fill="#F59E0B"/>
+            <circle cx="318" cy="150" r="4.3" fill="#F59E0B"/>
+            <circle cx="318" cy="282" r="4.3" fill="#F59E0B"/>
+            <circle cx="236" cy="150" r="4.3" fill="#F59E0B"/>
+
+            <circle cx="372" cy="92" r="4.3" fill="#EF4444"/>
+            <circle cx="372" cy="292" r="4.3" fill="#EF4444"/>
+            <circle cx="386" cy="196" r="4.3" fill="#EF4444"/>
+            <circle cx="300" cy="300" r="4.3" fill="#EF4444"/>
+          </g>
+
+          <g font-size="8.2" font-weight="650">
+            <rect x="40" y="84" width="100" height="15" rx="3" fill="#0B1B2B" stroke="#22C55E" stroke-width="0.9"/>
+            <text x="90" y="94.6" fill="#DCFCE7" text-anchor="middle">SF7 · −84 dBm · Pass</text>
+            <path d="M80 99L74 120" stroke="#22C55E" stroke-width="0.9"/>
+
+            <rect x="150" y="186" width="112" height="15" rx="3" fill="#0B1B2B" stroke="#F59E0B" stroke-width="0.9"/>
+            <text x="206" y="196.6" fill="#FEF3C7" text-anchor="middle">SF9 · −101 dBm · Margin</text>
+
+            <rect x="300" y="186" width="104" height="15" rx="3" fill="#0B1B2B" stroke="#EF4444" stroke-width="0.9"/>
+            <text x="352" y="196.6" fill="#FEE2E2" text-anchor="middle">SF12 · −116 dBm · Risk</text>
+            
+          </g>
+
+          <rect x="0" y="342" width="440" height="50" fill="#0B1B2B"/>
+          <g font-size="8.6" fill="#C3CFDC">
+            <circle cx="20" cy="358" r="3.6" fill="#22C55E"/><text x="29" y="361">Pass</text>
+            <circle cx="62" cy="358" r="3.6" fill="#F59E0B"/><text x="71" y="361">Thin margin</text>
+            <circle cx="132" cy="358" r="3.6" fill="#EF4444"/><text x="141" y="361">At risk</text>
+            <path d="M186 358h16" stroke="#2DD4BF" stroke-width="1.3" stroke-dasharray="3 2"/><text x="207" y="361">Signal-margin contours</text>
+            <text x="16" y="380" fill="#7C8DA3">Each point records RSSI, SNR, spreading factor and packet delivery.</text>
+          </g>
+        </svg></div>
+        <div class="body">
+          <div class="eyebrow">LoRaWAN Network Surveys</div>
+          <h3>Know the coverage before you commit</h3>
+          <p>Field-measured RF coverage surveys, gateway placement, post-deployment sign-off, and coverage rescue. Independent, vendor-agnostic, and with zero lock-in.</p>
+          <ul>
+            <li>Pre-deployment surveys before hardware is bought</li>
+            <li>Post-deployment sign-off against the design</li>
+            <li>Coverage rescue for dropouts and dead zones</li>
+          </ul>
+          <a class="btn" href="/surveys/">Explore LoRaWAN Surveys</a>
+        </div>
+      </article>
+      <article class="service-card">
+        <div class="visual"><svg viewBox="0 0 400 392" xmlns="http://www.w3.org/2000/svg" font-family="Inter, DejaVu Sans, sans-serif">
+          <defs>
+            <linearGradient id="bg-3" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#0E2438"/>
+              <stop offset="1" stop-color="#0A1A2A"/>
+            </linearGradient>
+            <marker id="arr-3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+              <path d="M1 1l6 4-6 4" fill="none" stroke="#2DD4BF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </marker>
+          </defs>
+          <rect width="400" height="392" fill="url(#bg-3)"/>
+          <g opacity="0.06" stroke="#fff" stroke-width="1">
+            <path d="M0 40h400M0 80h400M0 120h400M0 160h400M0 200h400M0 240h400M0 280h400M0 320h400M0 360h400"/>
+            <path d="M40 0v392M80 0v392M120 0v392M160 0v392M200 0v392M240 0v392M280 0v392M320 0v392M360 0v392"/>
+          </g>
+
+          <text x="18" y="26" fill="#5EEAD4" font-size="9.5" font-weight="700" letter-spacing="1.4">EDGE-TO-ENTERPRISE ARCHITECTURE</text>
+          <circle cx="318" cy="22" r="3.2" fill="#34D399"/>
+          <text x="326" y="26" fill="#94A3B8" font-size="9">Live pipeline</text>
+
+          <!-- Stage 1 -->
+          <g>
+            <rect x="18" y="40" width="364" height="66" rx="9" fill="#102A40" stroke="#1F3B55" stroke-width="1.2"/>
+            <rect x="30" y="53" width="40" height="40" rx="9" fill="#0EA5A4" opacity="0.16"/>
+            <g stroke="#5EEAD4" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="39" y="64" width="22" height="18" rx="2"/>
+              <path d="M44 64v-5M56 64v-5M44 82v5M56 82v5M39 70h-4M39 76h-4M61 70h4M61 76h4"/>
+            </g>
+            <text x="82" y="62" fill="#2DD4BF" font-size="8.5" font-weight="700" letter-spacing="1.2">01 · FIELD ASSETS</text>
+            <text x="82" y="78" fill="#fff" font-size="12.5" font-weight="700">PLCs, meters &amp; sensors</text>
+            <text x="82" y="94" fill="#9FB0C3" font-size="9.5">PLCs · Modbus RTU/TCP · LoRaWAN sensors</text>
+          </g>
+
+          <path d="M200 106v14" stroke="#2DD4BF" stroke-width="1.8" marker-end="url(#arr-3)"/>
+          <text x="210" y="117" fill="#7DD3C8" font-size="8.5">Poll · Sub-min to 15-min</text>
+
+          <!-- Stage 2 -->
+          <g>
+            <rect x="18" y="124" width="364" height="66" rx="9" fill="#102A40" stroke="#1F3B55" stroke-width="1.2"/>
+            <rect x="30" y="137" width="40" height="40" rx="9" fill="#0EA5A4" opacity="0.16"/>
+            <g stroke="#5EEAD4" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="38" y="150" width="24" height="16" rx="2.5"/>
+              <path d="M44 150v-6M56 150v-6"/>
+              <circle cx="44" cy="158" r="1.4" fill="#5EEAD4" stroke="none"/>
+              <circle cx="50" cy="158" r="1.4" fill="#5EEAD4" stroke="none"/>
+            </g>
+            <text x="82" y="146" fill="#2DD4BF" font-size="8.5" font-weight="700" letter-spacing="1.2">02 · BUFFERED EDGE</text>
+            <text x="82" y="162" fill="#fff" font-size="12.5" font-weight="700">Industrial cellular router</text>
+            <text x="82" y="178" fill="#9FB0C3" font-size="9.5">Store-and-forward · MQTT over TLS</text>
+            <g>
+              <rect x="236" y="146" width="136" height="20" rx="10" fill="#0B3B3A" stroke="#1E6B68"/>
+              <circle cx="248" cy="156" r="2.6" fill="#34D399"/>
+              <text x="255" y="159.5" fill="#A7F3D0" font-size="8.6" font-weight="600">0% gap · Store &amp; forward</text>
+            </g>
+          </g>
+
+          <path d="M200 190v14" stroke="#2DD4BF" stroke-width="1.8" marker-end="url(#arr-3)"/>
+          <text x="210" y="201" fill="#7DD3C8" font-size="8.5">MQTT / TLS · cellular</text>
+
+          <!-- Stage 3 -->
+          <g>
+            <rect x="18" y="208" width="364" height="66" rx="9" fill="#102A40" stroke="#1F3B55" stroke-width="1.2"/>
+            <rect x="30" y="221" width="40" height="40" rx="9" fill="#0EA5A4" opacity="0.16"/>
+            <g stroke="#5EEAD4" stroke-width="1.8" fill="none" stroke-linecap="round">
+              <ellipse cx="50" cy="234" rx="11" ry="4"/>
+              <path d="M39 234v14c0 2.2 4.9 4 11 4s11-1.8 11-4v-14"/>
+              <path d="M39 241c0 2.2 4.9 4 11 4s11-1.8 11-4"/>
+            </g>
+            <text x="82" y="230" fill="#2DD4BF" font-size="8.5" font-weight="700" letter-spacing="1.2">03 · TELEMETRY PLATFORM</text>
+            <text x="82" y="246" fill="#fff" font-size="12.5" font-weight="700">Multi-tenant ingestion</text>
+            <text x="82" y="262" fill="#9FB0C3" font-size="9.5">Validation · time-series storage</text>
+            <g>
+              <rect x="236" y="230" width="136" height="20" rx="10" fill="#0B3B3A" stroke="#1E6B68"/>
+              <circle cx="248" cy="240" r="2.6" fill="#34D399"/>
+              <text x="255" y="243.5" fill="#A7F3D0" font-size="8.6" font-weight="600">Fleet &amp; SIM monitored</text>
+            </g>
+          </g>
+
+          <path d="M200 274v14" stroke="#2DD4BF" stroke-width="1.8" marker-end="url(#arr-3)"/>
+          <text x="210" y="285" fill="#7DD3C8" font-size="8.5">Validated streams</text>
+
+          <!-- Stage 4 -->
+          <g>
+            <rect x="18" y="292" width="364" height="66" rx="9" fill="#102A40" stroke="#1F3B55" stroke-width="1.2"/>
+            <rect x="30" y="305" width="40" height="40" rx="9" fill="#0EA5A4" opacity="0.16"/>
+            <g stroke="#5EEAD4" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="38" y="313" width="24" height="17" rx="2"/>
+              <path d="M38 334h24M46 320l-3 3 3 3M54 320l3 3-3 3"/>
+            </g>
+            <text x="82" y="314" fill="#2DD4BF" font-size="8.5" font-weight="700" letter-spacing="1.2">04 · ENTERPRISE FEEDS</text>
+            <text x="82" y="330" fill="#fff" font-size="12.5" font-weight="700">Your systems, your data</text>
+            <text x="82" y="346" fill="#9FB0C3" font-size="9.5">REST APIs · Webhooks · Azure/AWS · Power BI · SCADA</text>
+          </g>
+
+          <text x="18" y="378" fill="#7C8DA3" font-size="8.5">Buffered at the edge · validated in the platform · delivered where your teams work</text>
+        </svg></div>
+        <div class="body">
+          <div class="eyebrow">High-Volume Industrial Telemetry</div>
+          <h3>Keep high-frequency data complete at scale</h3>
+          <p>Buffered edge-to-enterprise data pipelines across Modbus, MQTT and cellular, with fleet and SIM governance and proactive retained operations.</p>
+          <ul>
+            <li>Store-and-forward edge ingestion through outages</li>
+            <li>Validated feeds into your platform, cloud or SCADA</li>
+            <li>Fleet, SIM and billing control, plus retained ops</li>
+          </ul>
+          <a class="btn" href="/telemetry/">Explore High-Volume Telemetry</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="fit">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow">How they fit together</div>
+        <h2 class="sec-title">A practical path, with no obligation to take every step</h2>
+      </div>
+      <p class="sec-lead">Clients can engage for just one step, with zero lock-in.</p>
+    </div>
+    <div class="steps">
+      <div class="step first"><div class="n">1</div><h3>Prove coverage on site</h3><p>A measured LoRaWAN walk test shows where gateways should go and which zones are at risk.</p></div>
+      <div class="step"><div class="n">2</div><h3>Fixed-scope PoC</h3><p>A bench or single-site pipeline proves ingestion, buffering and the enterprise feed.</p></div>
+      <div class="step"><div class="n">3</div><h3>Resilient production rollout</h3><p>Take the proven design across the estate, with clean handover into your systems.</p></div>
+      <div class="step"><div class="n">4</div><h3>Optional retained operations</h3><p>Ongoing monitoring, SIM governance and incident response, only if you want it.</p></div>
+    </div>
+    <p class="path-note">You can book a call about a survey, a telemetry pilot, or the whole path.</p>
+  </div>
+</section>
+
+<section class="why">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow">Why work with us</div>
+        <h2 class="sec-title">Independent advice, grounded in running real fleets</h2>
+      </div>
+      <p class="sec-lead">Recommendations follow the site and the data, not a hardware catalogue.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-item">
+        <div class="big">No lock-in</div>
+        <h3>Independent and vendor-agnostic</h3>
+        <p>We design around open standards and the platforms you already use, so you keep the choice of hardware, network server and cloud.</p>
+      </div>
+      <div class="why-item">
+        <div class="big">Utility-grade</div>
+        <h3>Regulated utility-grade experience</h3>
+        <p>Hands-on operations experience with LoRaWAN and cellular field devices, where missing data has real consequences.</p>
+      </div>
+      <div class="why-item">
+        <div class="big">Fixed scope</div>
+        <h3>Scope and pricing agreed upfront</h3>
+        <p>You know the deliverables, the time on site and the fee before work starts, beginning with a short exploratory call.</p>
+      </div>
+    </div>
+    <div class="platforms">
+      <div class="lbl">Open standards</div>
+      <div class="names">
+        <span>Loriot</span>
+        <span>The Things Stack</span>
+        <span>ChirpStack</span>
+        <span>Modbus RTU/TCP</span>
+        <span>MQTT / TLS</span>
+        <span>Teltonika RMS</span>
+        <span>ThingsBoard</span>
+        <span>Datacake</span>
+        <span>Azure &amp; AWS</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta" id="book">
+  <div class="wrap">
+    <div class="cta-grid">
+      <div>
+        <div class="eyebrow">Next step</div>
+        <h2>Book an exploratory call</h2>
+        <p class="lead">A short, no-obligation conversation with an engineer about your site, your data, and the right first step.</p>
+        <div class="leave">What you leave the call with</div>
+        <ul>
+          <li>Which service fits: a LoRaWAN survey, a telemetry pilot, or both</li>
+          <li>What will be measured or proven, and how results are reported</li>
+          <li>Likely scope, timeline and the next fixed-price step</li>
+        </ul>
+      </div>
+      <form class="form" data-book data-subject="Exploratory call request" data-goal-label="Site or estate, and goal">
+        <h3>Request a call</h3>
+        <div class="fs">Tell us a little about your site or estate and we'll suggest a time.</div>
+        <div class="field"><label for="name">Name</label><input id="name" name="name" autocomplete="name" required></div>
+        <div class="field"><label for="email">Work email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+        <div class="field"><label for="goal">Site or estate, and goal</label><textarea id="goal" name="goal" rows="3"></textarea></div>
+        <button class="btn" type="submit">Book an exploratory call</button>
+        <div class="fine">No obligation · Fixed-scope next step agreed after the call</div>
+        <div class="confirm" hidden role="status"></div>
+      </form>
+    </div>
+    <footer>
+      <a class="brand" href="/">
+        <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true">
+  <rect x="0.5" y="0.5" width="31" height="31" rx="8" fill="#0EA5A4"/>
+  <circle cx="16" cy="21" r="2.4" fill="#fff"/>
+  <path d="M10.5 17.2a7.6 7.6 0 0 1 11 0" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <path d="M6.6 13.2a13 13 0 0 1 18.8 0" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+  <path d="M3.2 9.4a17.8 17.8 0 0 1 25.6 0" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity="0.4"/>
+</svg>
+        Field-to-Cloud IoT
+      </a>
+      <div class="fl">
+        <a href="surveys/">LoRaWAN Surveys</a>
+        <a href="telemetry/">High-Volume Telemetry</a>
+        <span>Independent industrial IoT · UK &amp; Europe</span>
+      </div>
+    </footer>
+  </div>
+</section>
+<script src="assets/site.js"></script>
+</body>
+</html>

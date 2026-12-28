@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LoRaWAN Network Surveys · Independent RF Surveys · UK &amp; Europe</title>
+<meta name="description" content="Independent LoRaWAN RF surveys: field-measured coverage, gateway placement, post-deployment sign-off and coverage rescue.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+<header class="site-nav">
+  <div class="wrap">
+    <a class="brand" href="../">
+      <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true">
+  <rect x="0.5" y="0.5" width="31" height="31" rx="8" fill="#0EA5A4"/>
+  <circle cx="16" cy="21" r="2.4" fill="#fff"/>
+  <path d="M10.5 17.2a7.6 7.6 0 0 1 11 0" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <path d="M6.6 13.2a13 13 0 0 1 18.8 0" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+  <path d="M3.2 9.4a17.8 17.8 0 0 1 25.6 0" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity="0.4"/>
+</svg>
+      Field-to-Cloud IoT
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="../">Home</a>
+      <a href="../surveys/" aria-current="page">LoRaWAN Surveys</a>
+      <a href="../telemetry/">High-Volume Telemetry</a>
+      <a class="btn" href="#book">Book a call</a>
+    </nav>
+  </div>
+</header>
+
+
+
+  
+
+  <header class="hero">
+    <div class="hero-grid">
+      <div>
+        <div class="kicker"><i></i>Independent RF surveys · UK &amp; Europe</div>
+        <h1>Stop guessing whether your LoRaWAN sensors will <span>stay online.</span></h1>
+        <p class="sub">We measure real radio coverage across your site, then tell you exactly where gateways should go, which zones are at risk, and what to fix. You get field data, not predictions, before you buy hardware or after your network starts letting you down.</p>
+        <div class="hero-ctas">
+          <a class="btn" href="#book">Book a 20-minute exploratory call
+            <svg width="12" height="12" viewBox="0 0 16 16"><path d="M3 8h9M8.5 4.5L12 8l-3.5 3.5" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="#surveys">See what's included</a>
+        </div>
+        <div class="pills">
+          <span class="pill"><svg viewBox="0 0 16 16"><path d="M8 1.5l5.5 2.2v4c0 3.3-2.3 5.9-5.5 6.8-3.2-.9-5.5-3.5-5.5-6.8v-4z" fill="none" stroke="#5EEAD4" stroke-width="1.4"/><path d="M5.6 8l1.7 1.7 3.2-3.4" fill="none" stroke="#5EEAD4" stroke-width="1.4" stroke-linecap="round"/></svg>Independent &amp; vendor-agnostic</span>
+          <span class="pill"><svg viewBox="0 0 16 16"><path d="M2 13.5V9M6 13.5V5.5M10 13.5V7.5M14 13.5V2.5" stroke="#5EEAD4" stroke-width="1.6" stroke-linecap="round"/></svg>Field-measured RF data</span>
+          <span class="pill"><svg viewBox="0 0 16 16"><rect x="3" y="2" width="10" height="12" rx="1.5" fill="none" stroke="#5EEAD4" stroke-width="1.4"/><path d="M5.5 6h5M5.5 8.5h5M5.5 11h3" stroke="#5EEAD4" stroke-width="1.3" stroke-linecap="round"/></svg>Fixed-price scope</span>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <svg viewBox="0 0 440 392" xmlns="http://www.w3.org/2000/svg" font-family="Inter, DejaVu Sans, sans-serif">
+          <defs>
+            <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+              <path d="M20 0H0V20" fill="none" stroke="#1E3448" stroke-width="0.6"/>
+            </pattern>
+            <radialGradient id="cov" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#0EA5A4" stop-opacity="0.45"/>
+              <stop offset="55%" stop-color="#0EA5A4" stop-opacity="0.16"/>
+              <stop offset="100%" stop-color="#0EA5A4" stop-opacity="0"/>
+            </radialGradient>
+            <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3"/></filter>
+          </defs>
+          <rect width="440" height="392" fill="#0F2236"/>
+          <rect width="440" height="392" fill="url(#grid)"/>
+
+          <rect x="0" y="0" width="440" height="30" fill="#0B1B2B"/>
+          <circle cx="16" cy="15" r="3.5" fill="#2DD4BF"/>
+          <text x="26" y="19" fill="#E2E8F0" font-size="10.5" font-weight="650">Site survey · measured RF walk test</text>
+          <text x="424" y="19" fill="#7C8DA3" font-size="9" text-anchor="end">EU868 · 14 test points</text>
+
+          <circle cx="128" cy="200" r="200" fill="url(#cov)"/>
+
+          <rect x="18" y="46" width="404" height="284" rx="4" fill="#122A40" fill-opacity="0.55" stroke="#3B5570" stroke-width="1.2" stroke-dasharray="5 4"/>
+
+          <g stroke="#5B7590" stroke-width="1.2" fill="#18324A">
+            <rect x="34" y="62" width="112" height="84" rx="2"/>
+            <rect x="166" y="62" width="104" height="58" rx="2"/>
+            <rect x="292" y="62" width="112" height="112" rx="2"/>
+            <rect x="34" y="206" width="84" height="106" rx="2"/>
+            <rect x="140" y="226" width="124" height="86" rx="2"/>
+            <rect x="292" y="226" width="112" height="86" rx="2"/>
+          </g>
+          <g stroke="#2C4A66" stroke-width="1">
+            <path d="M34 104h112M90 62v84"/>
+            <path d="M166 92h104"/>
+            <path d="M292 118h112M348 62v112"/>
+            <path d="M34 258h84"/>
+            <path d="M182 226v86M222 226v86"/>
+            <path d="M292 268h112"/>
+          </g>
+          <g fill="#8FA6BC" font-size="8" font-weight="600" letter-spacing="0.6">
+            <text x="41" y="74">WAREHOUSE A</text>
+            <text x="173" y="74">OFFICE</text>
+            <text x="299" y="74">PLANT ROOM</text>
+            <text x="41" y="218">STORE B</text>
+            <text x="147" y="238">WAREHOUSE C</text>
+            <text x="299" y="238">YARD UNIT</text>
+          </g>
+
+          <g fill="none" stroke="#2DD4BF">
+            <circle cx="128" cy="200" r="50" stroke-width="1.3" stroke-opacity="0.9"/>
+            <circle cx="128" cy="200" r="100" stroke-width="1.2" stroke-opacity="0.6" stroke-dasharray="4 3"/>
+            <circle cx="128" cy="200" r="152" stroke-width="1.2" stroke-opacity="0.38" stroke-dasharray="2 4"/>
+            <circle cx="128" cy="200" r="204" stroke-width="1.1" stroke-opacity="0.22" stroke-dasharray="2 5"/>
+          </g>
+          <g font-size="7.2" fill="#5EEAD4" text-anchor="middle">
+            <rect x="111" y="244" width="34" height="10" rx="2" fill="#0F2236" opacity="0.85"/>
+            <text x="128" y="251.6">−90 dBm</text>
+            <rect x="111" y="93" width="34" height="10" rx="2" fill="#0F2236" opacity="0.85"/>
+            <text x="128" y="100.6" opacity="0.85">−105 dBm</text>
+          </g>
+
+          <circle cx="128" cy="200" r="13" fill="#0EA5A4" opacity="0.35" filter="url(#glow)"/>
+          <circle cx="128" cy="200" r="9" fill="#0B1B2B" stroke="#2DD4BF" stroke-width="1.6"/>
+          <path d="M128 206v-8M124.5 200.5L128 196l3.5 4.5" stroke="#fff" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="80" y="160" width="96" height="15" rx="3" fill="#0B1B2B" stroke="#2DD4BF" stroke-width="0.8"/>
+          <text x="128" y="170.5" fill="#E6FFFA" font-size="8" font-weight="650" text-anchor="middle">Gateway · 8 m mast</text>
+
+          <g stroke="#0F2236" stroke-width="1.5">
+            <circle cx="72" cy="124" r="4.3" fill="#22C55E"/>
+            <circle cx="214" cy="100" r="4.3" fill="#22C55E"/>
+            <circle cx="76" cy="240" r="4.3" fill="#22C55E"/>
+            <circle cx="196" cy="172" r="4.3" fill="#22C55E"/>
+            <circle cx="170" cy="262" r="4.3" fill="#22C55E"/>
+            <circle cx="110" cy="286" r="4.3" fill="#22C55E"/>
+
+            <circle cx="246" cy="262" r="4.3" fill="#F59E0B"/>
+            <circle cx="318" cy="150" r="4.3" fill="#F59E0B"/>
+            <circle cx="318" cy="282" r="4.3" fill="#F59E0B"/>
+            <circle cx="236" cy="150" r="4.3" fill="#F59E0B"/>
+
+            <circle cx="372" cy="92" r="4.3" fill="#EF4444"/>
+            <circle cx="372" cy="292" r="4.3" fill="#EF4444"/>
+            <circle cx="386" cy="196" r="4.3" fill="#EF4444"/>
+            <circle cx="300" cy="300" r="4.3" fill="#EF4444"/>
+          </g>
+
+          <g font-size="8.2" font-weight="650">
+            <rect x="40" y="84" width="100" height="15" rx="3" fill="#0B1B2B" stroke="#22C55E" stroke-width="0.9"/>
+            <text x="90" y="94.6" fill="#DCFCE7" text-anchor="middle">SF7 · −84 dBm · Pass</text>
+            <path d="M80 99L74 120" stroke="#22C55E" stroke-width="0.9"/>
+
+            <rect x="150" y="186" width="112" height="15" rx="3" fill="#0B1B2B" stroke="#F59E0B" stroke-width="0.9"/>
+            <text x="206" y="196.6" fill="#FEF3C7" text-anchor="middle">SF9 · −101 dBm · Margin</text>
+
+            <rect x="300" y="186" width="104" height="15" rx="3" fill="#0B1B2B" stroke="#EF4444" stroke-width="0.9"/>
+            <text x="352" y="196.6" fill="#FEE2E2" text-anchor="middle">SF12 · −116 dBm · Risk</text>
+            
+          </g>
+
+          <rect x="0" y="342" width="440" height="50" fill="#0B1B2B"/>
+          <g font-size="8.6" fill="#C3CFDC">
+            <circle cx="20" cy="358" r="3.6" fill="#22C55E"/><text x="29" y="361">Pass</text>
+            <circle cx="62" cy="358" r="3.6" fill="#F59E0B"/><text x="71" y="361">Thin margin</text>
+            <circle cx="132" cy="358" r="3.6" fill="#EF4444"/><text x="141" y="361">At risk</text>
+            <path d="M186 358h16" stroke="#2DD4BF" stroke-width="1.3" stroke-dasharray="3 2"/><text x="207" y="361">Signal-margin contours</text>
+            <text x="16" y="380" fill="#7C8DA3">Each point records RSSI, SNR, spreading factor and packet delivery.</text>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </header>
+
+  <section class="who wrap" id="who">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow">Who this is for</div>
+        <h2 class="sec-title">Built for teams who need coverage they can prove</h2>
+      </div>
+      <p class="sec-lead">Whether you are planning a rollout, delivering one for a client, or fixing a live network.</p>
+    </div>
+    <div class="cards3">
+      <div class="who-card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#0B7F7E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V9l6-4v4l6-4v16"/><path d="M15 21V11l6 3v7"/><path d="M2 21h20"/><path d="M6.5 13h2M6.5 16.5h2M11.5 13h2M11.5 16.5h2"/></svg></div>
+        <h3>Ops &amp; Estates Teams</h3>
+        <p>Operations, facilities, estates, industrial and utility leads deploying LoRaWAN sensors across buildings, plant, chambers or outdoor assets.</p>
+        <div class="need"><b>You need:</b> confidence the sensors will report reliably before committing budget.</div>
+      </div>
+      <div class="who-card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#0B7F7E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M16.5 14.6c2.6.3 4.5 2.3 4.5 5.4"/></svg></div>
+        <h3>IoT Consultancies &amp; Integrators</h3>
+        <p>Consultancies and system integrators who design or install LoRaWAN networks and need independent RF verification for their clients.</p>
+        <div class="need"><b>You need:</b> a neutral third-party measurement that backs up your design.</div>
+      </div>
+      <div class="who-card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#0B7F7E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 0 1 13.7-5.6L20 8.5"/><path d="M20 4v4.5h-4.5"/><path d="M20 12a8 8 0 0 1-13.7 5.6L4 15.5"/><path d="M4 20v-4.5h4.5"/><path d="M12 9v3.5l2 1.5"/></svg></div>
+        <h3>Live Estates Fixing Dropouts</h3>
+        <p>Teams with a live network suffering dropouts, dead zones or premature battery drain, where sensors keep falling back to SF11–SF12.</p>
+        <div class="need"><b>You need:</b> the root cause and a prioritised fix plan, not more guesswork.</div>
+      </div>
+    </div>
+    <div class="callstrip">
+      <div class="cs-left">
+        <div class="cs-k">The 20-minute exploratory call</div>
+        <h3>Arrive curious, leave with a clear plan</h3>
+        <p>A short conversation with an engineer. No obligation, and no preparation needed beyond a rough idea of your site.</p>
+      </div>
+      <ol class="cs-list">
+        <li><b>01</b><span>Which survey fits your site and stage</span></li>
+        <li><b>02</b><span>What will be measured and how results are reported</span></li>
+        <li><b>03</b><span>Likely time on site and report turnaround</span></li>
+        <li><b>04</b><span>What your fixed-price proposal will cover</span></li>
+      </ol>
+    </div>
+  </section>
+
+
+
+
+  <section class="pkgs wrap" id="surveys">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow">Surveys</div>
+        <h2 class="sec-title">Three survey packages, one clear answer</h2>
+      </div>
+      <p class="sec-lead">Every package is fixed-price, scoped on a short call, and delivered with an engineering walkthrough.</p>
+    </div>
+    <div class="cards3">
+      <div class="pkg featured">
+        <span class="badge teal">Most popular</span>
+        <h3>Pre-deployment survey</h3>
+        <p class="tag">Prove coverage before buying gateways or booking installers.</p>
+        <ul>
+          <li>Temporary test gateway placed at candidate locations</li>
+          <li>Walk test of every planned sensor position</li>
+          <li>Measured coverage map with margin per point</li>
+          <li>Recommended gateway count, positions and antennas</li>
+        </ul>
+        <div class="meta">
+          <div><span>On site</span><b>Half day to 2 days</b></div>
+          <div><span>Report</span><b>Within 5 working days</b></div>
+        </div>
+      </div>
+      <div class="pkg">
+        <span class="badge">Independent check</span>
+        <h3>Post-deployment sign-off</h3>
+        <p class="tag">Independent pass/fail verification against your design spec.</p>
+        <ul>
+          <li>Measure the installed network as built</li>
+          <li>Compare each zone against the agreed design targets</li>
+          <li>Pass, margin and fail results per test point</li>
+          <li>Snag list for any zones that fall short</li>
+        </ul>
+        <div class="meta">
+          <div><span>On site</span><b>Half day to 1 day</b></div>
+          <div><span>Sign-off pack</span><b>Within 3 working days</b></div>
+        </div>
+      </div>
+      <div class="pkg">
+        <span class="badge">Fault finding</span>
+        <h3>Coverage rescue</h3>
+        <p class="tag">Root-cause RF diagnosis for packet loss, dead zones and SF11–SF12 battery drain.</p>
+        <ul>
+          <li>Review gateway logs, spreading factors and retries</li>
+          <li>Walk test of problem zones and healthy references</li>
+          <li>Separate coverage gaps from interference and settings</li>
+          <li>Prioritised fix plan with expected benefit</li>
+        </ul>
+        <div class="meta">
+          <div><span>On site</span><b>1-day walk test</b></div>
+          <div><span>Fix plan</span><b>Within 3 working days</b></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="deliv wrap" id="deliverables">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow">Deliverables</div>
+        <h2 class="sec-title">What you walk away with</h2>
+      </div>
+      <p class="sec-lead">Practical outputs your team, installer or integrator can act on straight away.</p>
+    </div>
+    <div class="grid2">
+      <div class="dcard">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#0B7F7E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4L3 6.5v13L9 17l6 2.5 6-2.5v-13L15 6.5 9 4z"/><path d="M9 4v13M15 6.5v13"/></svg></div>
+        <div>
+          <div class="dnum">01</div>
+          <h3>Measured RF coverage map</h3>
+          <p>Every test point plotted on your site plan with RSSI, SNR, spreading factor and packet loss, colour-coded pass, margin or risk.</p>
+        </div>
+      </div>
+      <div class="dcard">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#0B7F7E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6-5.2-6-10a6 6 0 0 1 12 0c0 4.8-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg></div>
+        <div>
+          <div class="dnum">02</div>
+          <h3>Gateway placement plan</h3>
+          <p>Recommended gateway locations, mounting heights, antenna types and backhaul options, ready to hand to your installer.</p>
+        </div>
+      </div>
+      <div class="dcard">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#0B7F7E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="16" height="10" rx="2"/><path d="M21 10.5v3"/><path d="M6.5 10.5v3M10 10.5v3"/></svg></div>
+        <div>
+          <div class="dnum">03</div>
+          <h3>Battery &amp; margin risk view</h3>
+          <p>Red, amber and green flags on weak zones, high spreading factors and interference, so you can see where batteries will drain early.</p>
+        </div>
+      </div>
+      <div class="dcard">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#0B7F7E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4V5z"/><path d="M8 9h8M8 12h5"/></svg></div>
+        <div>
+          <div class="dnum">04</div>
+          <h3>30-minute engineering walkthrough</h3>
+          <p>A live session to talk through the findings, answer questions and agree the recommended next steps with your team.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+
+  <section class="why wrap">
+    <div>
+      <div class="eyebrow">Why work with us</div>
+      <h2 class="sec-title">Independent advice, grounded in running real fleets</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-item">
+        <div class="big">No lock-in</div>
+        <h3>Zero hardware or LNS lock-in</h3>
+        <p>We don't sell gateways or sensors, so recommendations are based purely on what your site needs.</p>
+      </div>
+      <div class="why-item">
+        <div class="big">10+ years</div>
+        <h3>Running industrial telemetry fleets</h3>
+        <p>Hands-on operations experience with LoRaWAN and cellular field devices, billing data and platform integrations.</p>
+      </div>
+      <div class="why-item">
+        <div class="big">Fixed price</div>
+        <h3>Scope and pricing agreed upfront</h3>
+        <p>You know the cost, the days on site and the deliverables before any work starts.</p>
+      </div>
+    </div>
+    <div class="platforms">
+      <div class="lbl">Works with your platform</div>
+      <div class="names">
+        <span>Loriot</span><span>The Things Stack</span><span>ChirpStack</span><span>ThingsBoard</span><span>Datacake</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="how wrap" id="how">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow">How it works</div>
+        <h2 class="sec-title">From first call to clear findings in four steps</h2>
+      </div>
+      <p class="sec-lead">A simple, low-commitment start: 20 minutes to see whether a survey is right for your site.</p>
+    </div>
+    <div class="steps">
+      <div class="step first">
+        <div class="n">1</div>
+        <h3>20-min exploratory call</h3>
+        <p>We discuss your site, sensor plans or current problems, and which survey fits.</p>
+        <span class="when">Free · 20 minutes</span>
+      </div>
+      <div class="step">
+        <div class="n">2</div>
+        <h3>Fixed-price proposal</h3>
+        <p>A written scope with site days, deliverables, access needs and a fixed price.</p>
+        <span class="when">Within 48 hours</span>
+      </div>
+      <div class="step">
+        <div class="n">3</div>
+        <h3>On-site RF walk test</h3>
+        <p>We bring portable test gateways and field transmitters and measure every key location.</p>
+        <span class="when">Half day to 2 days</span>
+      </div>
+      <div class="step">
+        <div class="n">4</div>
+        <h3>Report &amp; walkthrough</h3>
+        <p>Your report and a 30-minute engineering walkthrough, with optional ongoing platform support.</p>
+        <span class="when">3 to 5 working days</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="scopes wrap">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow">Typical site scopes</div>
+        <h2 class="sec-title">How long a survey usually takes</h2>
+      </div>
+      <p class="sec-lead">Indicative only. Your fixed-price proposal confirms the exact scope.</p>
+    </div>
+    <div class="table-scroll"><table>
+      <thead>
+        <tr><th style="width:27%">Site type</th><th style="width:19%">Typical duration</th><th>Key RF factor</th><th style="width:22%">Usual package</th></tr>
+      </thead>
+      <tbody>
+        <tr><td class="site">Industrial / warehouse</td><td class="dur">Half day to 1 day</td><td>Steel racking, mezzanines, roller doors and machinery</td><td>Pre-deployment or rescue</td></tr>
+        <tr><td class="site">Utilities / chambers</td><td class="dur">1 day</td><td>Below-ground attenuation, chamber lids and confined access</td><td>Pre-deployment or sign-off</td></tr>
+        <tr><td class="site">Multi-building campus</td><td class="dur">1 to 2 days</td><td>Building fabric, distance between blocks and outdoor paths</td><td>Pre-deployment</td></tr>
+        <tr><td class="site">Rural / outdoor</td><td class="dur">1 to 2 days</td><td>Terrain, vegetation, long links and antenna height</td><td>Pre-deployment or rescue</td></tr>
+      </tbody>
+    </table></div>
+    <div class="bring">
+      <div>
+        <h3>What to bring to the 20-minute call</h3>
+        <p class="s">Nothing formal. A rough picture is enough.</p>
+      </div>
+      <ul>
+        <li>Site type, rough size and number of buildings</li>
+        <li>Whether sensors are planned or already live</li>
+        <li>Known problem areas or dropouts</li>
+        <li>Gateway or platform you use, or expect to use</li>
+      </ul>
+    </div>
+  </section>
+
+
+
+
+
+  <section class="faq faq4 wrap" id="faq">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow">Common questions</div>
+        <h2 class="sec-title">Answers before you book</h2>
+      </div>
+    </div>
+    <div class="faq-grid">
+      <div class="q">
+        <h3><i>Q</i>Do we need to buy equipment before a survey?</h3>
+        <p>No. For a pre-deployment survey we bring portable test gateways and field transmitters, so you can prove coverage before committing to hardware or installers.</p>
+      </div>
+      <div class="q">
+        <h3><i>Q</i>Are you tied to any hardware or platform vendor?</h3>
+        <p>No. The survey is independent and vendor-agnostic. It works alongside Loriot, The Things Stack, ChirpStack, ThingsBoard, Datacake and other LoRaWAN platforms.</p>
+      </div>
+      <div class="q">
+        <h3><i>Q</i>What happens on the 20-minute call?</h3>
+        <p>We cover your site, what you need the network to achieve, and which survey fits. You leave knowing the likely scope, time on site, deliverables and next step.</p>
+      </div>
+      <div class="q">
+        <h3><i>Q</i>Can you help after the report?</h3>
+        <p>Yes. If you want support acting on the findings, optional ongoing platform support can follow, from gateway changes to monitoring device health and battery trends.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta cta4" id="book">
+    <div class="cta-grid">
+      <div>
+        <div class="eyebrow">Next step</div>
+        <h2>Book your 20-minute exploratory call</h2>
+        <p class="lead">A short, no-obligation conversation with an engineer about your site and your LoRaWAN plans.</p>
+        <div class="leave">What you leave the call with</div>
+        <ul>
+          <li>A clear view of which survey fits your site</li>
+          <li>What will be measured and how the results are reported</li>
+          <li>Typical time on site and report turnaround</li>
+          <li>What your fixed-price proposal will cover</li>
+        </ul>
+      </div>
+      <form class="form" data-book data-subject="LoRaWAN survey exploratory call" data-goal-label="Site location &amp; goal">
+        <h3>Request a call</h3>
+        <div class="fs">Tell us a little about your site and we'll suggest a time.</div>
+        <div class="field"><label for="name">Name</label><input id="name" name="name" autocomplete="name" required></div>
+        <div class="field"><label for="email">Work email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+        <div class="field"><label for="goal">Site location &amp; goal</label><textarea id="goal" name="goal" rows="3"></textarea></div>
+        <button class="btn" type="submit">Book a 20-minute exploratory call</button>
+        <div class="fine">No obligation · Fixed-price proposal within 48 hours</div>
+        <div class="confirm" hidden role="status"></div>
+      </form>
+    </div>
+    <div class="recap">
+      <div><span>01 · Before you buy</span><b>Pre-deployment survey</b><em>Report within 5 working days</em></div>
+      <div><span>02 · After install</span><b>Post-deployment sign-off</b><em>Sign-off pack within 3 working days</em></div>
+      <div><span>03 · Live network issues</span><b>Coverage rescue</b><em>Fix plan within 3 working days</em></div>
+    </div>
+    <footer>
+      <a class="brand" href="../">
+        <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true">
+  <rect x="0.5" y="0.5" width="31" height="31" rx="8" fill="#0EA5A4"/>
+  <circle cx="16" cy="21" r="2.4" fill="#fff"/>
+  <path d="M10.5 17.2a7.6 7.6 0 0 1 11 0" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <path d="M6.6 13.2a13 13 0 0 1 18.8 0" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+  <path d="M3.2 9.4a17.8 17.8 0 0 1 25.6 0" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity="0.4"/>
+</svg>
+        Field-to-Cloud IoT
+      </a>
+      <div class="fl">
+        <a href="../surveys/">LoRaWAN Surveys</a>
+        <a href="../telemetry/">High-Volume Telemetry</a>
+        <span>Independent LoRaWAN RF Surveys · UK &amp; Europe</span>
+      </div>
+    </footer>
+  </section>
+
+
+
+<script src="../assets/site.js"></script>
+</body>
+</html>
