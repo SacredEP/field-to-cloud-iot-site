@@ -380,3 +380,7 @@ footer a { color: #C9D4E0; text-decoration: none; }
   .scopes table td:nth-child(3)::before { content: "Common failure mode"; }
   .scopes table td:nth-child(4)::before { content: "How we solve it"; color: #0B7F7E; }
 }
+
+@media (max-width: 640px) {
+  [id] { scroll-margin-top: 160px; }
+}
