@@ -384,3 +384,21 @@ footer a { color: #C9D4E0; text-decoration: none; }
 @media (max-width: 640px) {
   [id] { scroll-margin-top: 160px; }
 }
+
+.calendar-booking { margin-top: 26px; }
+.btn.calendar-booking-btn {
+  background: var(--teal); color: #04201F; font-size: 18px; font-weight: 750;
+  padding: 16px 28px; border-radius: 10px; min-height: 58px;
+  box-shadow: 0 8px 24px rgba(14,165,164,0.28);
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+.btn.calendar-booking-btn:hover { background: #2DD4BF; transform: translateY(-1px); }
+.btn.calendar-booking-btn:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+.calendar-booking-note { margin-top: 10px; color: #C3CFDC; font-size: 14px; }
+.form.email-enquiry .btn {
+  background: #fff; color: var(--teal-deep); border: 1px solid var(--teal-deep);
+}
+.form.email-enquiry .btn:hover { background: #E6F7F6; }
+@media (max-width: 640px) {
+  .btn.calendar-booking-btn { width: 100%; padding: 15px 16px; }
+}
