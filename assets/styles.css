@@ -402,3 +402,9 @@ footer a { color: #C9D4E0; text-decoration: none; }
 @media (max-width: 640px) {
   .btn.calendar-booking-btn { width: 100%; padding: 15px 16px; }
 }
+
+.honeypot { display: none; }
+.confirm { overflow-wrap: anywhere; }
+.confirm-error { background: #FEF2F2; color: #991B1B; border-color: #FECACA; }
+.confirm-error a { color: #991B1B; font-weight: 650; text-decoration: underline; }
+.form .btn:disabled { opacity: 0.65; cursor: wait; }

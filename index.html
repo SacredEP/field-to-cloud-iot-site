@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/styles.css">
+<link rel="stylesheet" href="assets/styles.css?v=2">
 </head>
 <body>
 <header class="site-nav">
@@ -473,15 +473,19 @@
           <li>Likely scope, timeline and the next fixed-price step</li>
         </ul>
       </div>
-      <form class="form email-enquiry" data-book data-subject="Exploratory call request" data-goal-label="Site or estate, and goal">
-        <h3>Prefer to email? Send an enquiry</h3>
-        <div class="fs">Send us a few details by email and we'll get back to you.</div>
+      <form class="form email-enquiry" data-enquiry data-page="Home" action="https://easyformsubmit.com/s/fb_uofn1psz" method="POST">
+        <h3>Prefer to write? Send an enquiry</h3>
+        <div class="fs">Send us your question and we'll get back to you by email.</div>
         <div class="field"><label for="name">Name</label><input id="name" name="name" autocomplete="name" required></div>
         <div class="field"><label for="email">Work email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
-        <div class="field"><label for="goal">Site or estate, and goal</label><textarea id="goal" name="goal" rows="3"></textarea></div>
-        <button class="btn" type="submit">Draft an email enquiry</button>
-        <div class="fine">No obligation · Fixed-scope next step agreed after the call</div>
-        <div class="confirm" hidden role="status"></div>
+        <div class="field"><label for="message">Message</label><textarea id="message" name="message" rows="3" placeholder="Tell us about your site or estate and what you would like to achieve." required></textarea></div>
+        <input type="hidden" name="page" value="Home">
+        <input type="hidden" name="subject" value="Website enquiry – Field-to-Cloud IoT (Home)">
+        <input type="hidden" name="from_name" value="Field-to-Cloud IoT">
+        <div class="honeypot" aria-hidden="true"><label for="website-fax">Leave this field empty</label><input id="website-fax" type="text" name="_honey" tabindex="-1" autocomplete="off"></div>
+        <button class="btn" type="submit">Send enquiry</button>
+        <div class="fine">No obligation · We'll reply to your work email</div>
+        <div class="confirm" hidden role="status" aria-live="polite"></div>
       </form>
     </div>
     <footer>
@@ -503,6 +507,6 @@
     </footer>
   </div>
 </section>
-<script src="assets/site.js"></script>
+<script src="assets/site.js?v=2"></script>
 </body>
 </html>
