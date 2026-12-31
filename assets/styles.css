@@ -408,3 +408,7 @@ footer a { color: #C9D4E0; text-decoration: none; }
 .confirm-error { background: #FEF2F2; color: #991B1B; border-color: #FECACA; }
 .confirm-error a { color: #991B1B; font-weight: 650; text-decoration: underline; }
 .form .btn:disabled { opacity: 0.65; cursor: wait; }
+
+.timing-note { margin-top: 20px; font-size: 14px; line-height: 1.55; color: var(--muted); }
+.q a.faq-link { color: var(--teal-deep); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.q a.faq-link:hover { color: var(--navy); }
